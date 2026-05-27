@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rubéola - Secretaria de Saúde</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.4;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .header {
+      background: #f4f6f8;
+      color: #333;
+      padding: 30px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .intro {
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+
+    .accordion {
+      background-color: #f4f6f8;
+      color: black;
+      border-radius: 0px;
+      margin-bottom: 15px;
+      overflow: hidden;
+      box-shadow: 0 0px 0px rgba(0,0,0,0.08);
+    }
+
+    .accordion-header {
+      width: 100%;
+      background: #f4f6f8;
+      color: black;
+      border: none;
+      border-left: 3px solid #A83C8D;
+      outline: none;
+      text-align: left;
+      padding: 5px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .accordion-header:hover {
+      background-color: #f4f6f8;
+    }
+
+    .accordion-content {
+      display: none;
+      padding: 0 20px 20px;
+      border: none;
+    }
+
+    .accordion-content ul {
+      padding-left: 20px;
+    }
+
+    .accordion-header::after {
+      content: "+";
+      font-size: 1.5rem;
+      color: #A83C8D;
+    }
+
+    .accordion.active .accordion-header::after {
+      content: "−";
+    }
+    
+    .sub-accordion {
+      margin-top: 10px;
+      border-left: 3px solid #FFD200;
+      background: #f4f6f8;
+      border-radius: 6px;
+}
+
+    .sub-accordion-header {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 15px;
+      text-align: left;
+      font-weight: bold;
+      cursor: pointer;
+}
+
+    .sub-accordion-content ul {
+      padding-left: 20px;
+    }
+
+    .sub-accordion-header::after {
+      content: "+";
+      font-size: 1.5rem;
+      color: #FFD200;
+    }
+
+    .sub-accordion.active .sub-accordion-header::after {
+      content: "−";
+    }
+
+    .sub-accordion-content {
+      display: none;
+      padding: 0 15px 15px;
+}
+
+    .text-box {
+     background-color: #f8fafc;
+     border: 1px solid black;
+     padding: 15px;
+     margin-top: 15px;
+     border-radius: 6px;
+}
+
+    .footer {
+      margin-top: 40px;
+      background: #f4f6f8;
+      padding: 25px;
+      border-radius: 0px;
+      box-shadow: 0 0px 0px rgba(0,0,0,0.08);
+    }
+
+    .footer h3 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    a {
+      color: #005a9c;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .accordion-header {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- CABEÇALHO -->
+    <div class="header">
+      <h1>Rubéola</h1>
+
+      <div class="intro">
+       A rubéola é uma doença exantemática aguda, de etiologia viral,
+       que apresenta alta contagiosidade. A rubéola geralmente tem apresentação benigna, 
+       muitas vezes é subclínica e tem baixa letalidade. A importância epidemiológica da rubéola está 
+       representada pela ocorrência da Síndrome da Rubéola Congênita (SRC) que atinge o feto ou 
+       o recém-nascido cujas mães se infectaram durante a gestação. 
+       A infecção na gravidez acarreta inúmeras complicações para a mãe (aborto, natimorto) 
+       e malformações congênitas na criança (surdez, problemas cardíacos, lesões oculares e outras).
+
+      </div>
+    </div>
+
+    <!-- SINTOMAS -->
+    <div class="accordion">
+      <button class="accordion-header">
+        Sintomas
+      </button>
+
+      <div class="accordion-content">
+        <p>
+        Os principais sintomas da rubéola são:  
+        </p>
+        
+        <ul>
+          <li>Febre baixa</li>
+          <li>Manchas vermelhas na pele</li>
+          <li>Aumento dos gânglios linfáticos</li>
+          <li>Dor de cabeça</li>
+          <li>Mal-estar</li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- DIAGNÓSTICO -->
+    <div class="accordion">
+      <button class="accordion-header">
+        Diagnóstico
+      </button>
+      <div class="accordion-content">
+        <p>
+          O diagnóstico da rubéola necessita de exames laboratoriais para confirmação ou descarte de casos,
+          como titulação de anticorpos IgM e IgG para rubéola e coleta de material para identificação viral,
+          swab de naso e orofaringe e urina. 
+        </p>
+        
+      </div>
+    </div>
+
+    <!-- TRANSMISSÂO -->
+     <div class="accordion">
+      <button class="accordion-header">
+        Transmissão
+      </button>
+      <div class="accordion-content">
+        <p>
+         A transmissão é direta de pessoa a pessoa, 
+         por meio das secreções expelidas pelo doente ao tossir, falar ou respirar. <br>
+         A rubéola também é transmitida por via transplacentária, da mãe para o feto. 
+         A criança com rubéola congênita pode eliminar o vírus pela urina e por secreções nasofaríngeas. 
+        </p>
+        
+        <p>
+          O período de transmissibilidade é de 5 a 7 dias antes e depois do início do exantema, que é uma erupção cutânea. <br>
+          O período de incubação médio do vírus, ou seja, tempo em que os primeiros sinais 
+          levam para se manifestar desde a infecção, é de 17 dias, variando de 14 a 21 dias, conforme cada caso.
+        </p>
+        
+      </div>
+    </div>
+    
+    <!-- ÁREAS DE RISCO -->
+      <div class="accordion">
+      <button class="accordion-header">
+        Áreas de Risco
+      </button>
+      <div class="accordion-content">
+        <p>
+          A rubéola está atualmente eliminada do Brasil; porém ainda está presente em outros países,
+          podendo ser importada para o Brasil por pessoas infectadas em outros locais.
+        </p>
+        
+      </div>
+    </div>
+    
+    <!-- TRATAMENTO -->
+    <div class="accordion">
+      <button class="accordion-header">
+        Tratamento
+      </button>
+
+      <div class="accordion-content">
+        <p>
+          Não existe tratamento específico para a rubéola.
+          O manejo é realizado com medidas de suporte e controle dos sintomas.
+        </p>
+
+      </div>
+    </div>
+    
+    <!-- PREVENÇÃO -->
+        <div class="accordion">
+      <button class="accordion-header">
+        Prevenção
+      </button>
+
+      <div class="accordion-content">
+        <p>
+          A vacina tríplice viral é a medida de prevenção mais eficaz contra a rubéola, 
+          protegendo também contra o sarampo e a caxumba. 
+          No calendário de vacinação de rotina, a primeira dose deve ser administrada a toda criança 
+          de um ano de idade e uma segunda dose a crianças de 15 meses.
+          Os adolescentes e adultos jovens até 29 anos de idade devem ter duas doses da vacina 
+          e as pessoas acima dos 30 até os 59 anos devem ter uma dose de vacina.  
+          Os profissionais de saúde devem conter duas doses de tríplice viral, independentemente da idade. 
+        </p>
+        
+        <p><Strong>Viajantes</Strong><br>
+        A norma preconizada pelo Programa Nacional de Vacinação é que todos os indivíduos abaixo de 29 anos
+        tenham duas doses da vacina e as pessoas acima dos 30 até os 59 anos devem ter uma dose de vacina.
+</p>
+      </div>
+    </div>
+    
+    <!-- MATERIAL DE APOIO -->
+    <div class="accordion">
+      <button class="accordion-header">
+        Material de Divulgação
+      </button>
+
+      <div class="accordion-content">
+        <ul>
+          <li><a href="#">Folder educativo</a></li>
+          <li><a href="https://www.saude.df.gov.br/documents/37101/0/Rubeola.jpg/1d4b8440-8f7b-1644-1b4d-9a8e5ebf6c0a?t=1722450058209">Cartaz para unidades de saúde</a></li>
+          <li><a href="#">Vídeoaula sobre diagnóstico</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- VIGILÂNCIA -->
+    <div class="accordion">
+      <button class="accordion-header">
+        Vigilância e Material de Apoio
+      </button>
+
+      <div class="accordion-content">
+        <div class="text-box">
+  <strong>Definição de caso suspeito:</strong>
+  Todo paciente que apresente febre e exantema maculopapular, 
+  acompanhado delinfoadenopatia retroaurícular, occipital e cervical, 
+  independente da idade e da situação vacinal.
+</div>
+        <ul>
+          <li><a href="https://www.saude.df.gov.br/documents/37101/0/Ficha+de+investiga%C3%A7%C3%A3o+de+doen%C3%A7as+exantem%C3%A1ticas.pdf/1d632554-a5b3-7dbf-6a14-34a9aeab4e58">Ficha de notificação</a></li>
+          <li><a href="https://www.saude.df.gov.br/documents/37101/0/Guia+de+vigil%C3%A2ncia+em+sa%C3%BAde+-+vol.+1+%281%29.pdf/381f763a-245d-ecd2-c0c1-96ab13dde521?t=1729516121271">Guia de vigilância epidemiológica</a></li>
+          <li><a href="#">Protocolo de manejo</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- INFORMES E BOLETINS EPIDEMIOLÓGICOS -->
+     <div class="accordion">
+      <button class="accordion-header">
+       Documentos Epidemiológicos
+      </button>
+
+      <div class="accordion-content">
+        <div class="sub-accordion">
+          <button class="sub-accordion-header">
+            2026
+          </button>
+          
+          <div class="sub-accordion-content">
+            <ul>
+               <li><a href="#">Boletim 01/2026</a></li>
+               <li><a href="#">Boletim 02/2026</a></li>
+               <li><a href="#">Boletim 03/2026</a></li>
+            </ul>
+            
+    </div>
+    </div>
+         <div class="sub-accordion">
+          <button class="sub-accordion-header">
+            2025
+          </button>
+          
+          <div class="sub-accordion-content">
+            <ul>
+               <li><a href="#">Boletim 01/2025</a></li>
+               <li><a href="#">Boletim 02/2025</a></li>
+               <li><a href="#">Boletim 03/2025</a></li>
+            </ul>
+    </div>
+    </div>
+     <div class="sub-accordion">
+          <button class="sub-accordion-header">
+            2024
+          </button>
+          
+          <div class="sub-accordion-content">
+            <ul>
+               <li><a href="#">Boletim 01/2024</a></li>
+               <li><a href="#">Boletim 02/2024</a></li>
+               <li><a href="#">Boletim 03/2024</a></li>
+            </ul>
+    </div>
+    
+    </div>
+    </div>
+    </div>
+    
+    <!-- NOTAS TÉCNICAS -->
+     <div class="accordion">
+      <button class="accordion-header">
+        Notas Técnicas
+      </button>
+
+      <div class="accordion-content">
+        <ul>
+          <li><a href="#">Nota técnica nº 01/2024</a></li>
+          <li><a href="#">Nota técnica nº 32/2025</a></li>
+          <li><a href="#">Nota técnica nº 03/2026</a></li>
+          <li><a href="#">Nota técnica nº 04/2026</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- LINK MS -->
+     <div class="intro">
+       <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/r/rubeola">Link do ministério da saúde para mais informações</a>
+    <!-- RODAPÉ -->
+    <div class="footer">
+      <h3>Área Responsável</h3>
+
+      <p>
+        <a href="https://www.saude.df.gov.br/gerencia-de-vigilancia-das-doencas-imunopreveniveis-e-de-transmissao-hidrica-alimentar">Gerência de Vigilância das Doenças Imunopreveníveis e de Transmissão Hídrica e Alimentar (GEVITHA)</a>
+      </p>
+
+      <p>
+        E-mail: exantematicas.df@saude.df.gov.br<br>
+        Telefone: (61) 3449-4439
+      </p>
+    </div>
+
+  </div>
+
+  <script>
+    const accordions = document.querySelectorAll(".accordion");
+
+    accordions.forEach((accordion) => {
+      const button = accordion.querySelector(".accordion-header");
+
+      button.addEventListener("click", () => {
+        accordion.classList.toggle("active");
+
+        const content = accordion.querySelector(".accordion-content");
+
+        if (content.style.display === "block") {
+          content.style.display = "none";
+        } else {
+          content.style.display = "block";
+        }
+      });
+    });
+  </script>
+  
+  <script>
+  const subAccordions = document.querySelectorAll(".sub-accordion");
+
+subAccordions.forEach((accordion) => {
+  const button = accordion.querySelector(".sub-accordion-header");
+
+  button.addEventListener("click", () => {
+        accordion.classList.toggle("active");
+
+    const content = accordion.querySelector(".sub-accordion-content");
+
+    if (content.style.display === "block") {
+      content.style.display = "none";
+    } else {
+      content.style.display = "block";
+    }
+
+  });
+});</script>
+</body>
+</html>
